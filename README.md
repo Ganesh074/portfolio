@@ -83,10 +83,6 @@ An application for tracking income and expenses with database integration.
 
 A responsive website built using HTML, CSS, and JavaScript.
 
-## 🌐 Live Demo
-
-Add your deployed website link here after deployment.
-
 ## 👨‍💻 Author
 
 **Ganesh Nakkina**
