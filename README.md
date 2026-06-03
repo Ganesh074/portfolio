@@ -1,16 +1,100 @@
-# React + Vite
+# Portfolio Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A personal portfolio website built using React and Vite to showcase my skills, projects, and contact information.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* Responsive design
+* Modern user interface
+* About Me section
+* Skills section
+* Projects showcase
+* Contact information
+* Fast performance with Vite
 
-## React Compiler
+## 🛠️ Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* React.js
+* Vite
+* JavaScript
+* HTML5
+* CSS3
 
-## Expanding the ESLint configuration
+## 📂 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```text
+portfolio/
+├── public/
+├── src/
+│   ├── components/
+│   ├── App.jsx
+│   ├── App.css
+│   └── main.jsx
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+## ⚙️ Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Ganesh074/Portfolio.git
+```
+
+Navigate to the project folder:
+
+```bash
+cd Portfolio
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+## 📸 Portfolio Sections
+
+* Home
+* About
+* Skills
+* Projects
+* Contact
+
+## 📚 Projects Included
+
+### HR Management System
+
+A Java-based application for managing employee onboarding and leave requests.
+
+### Personal Finance Tracker
+
+An application for tracking income and expenses with database integration.
+
+### Tourism Website
+
+A responsive website built using HTML, CSS, and JavaScript.
+
+## 🌐 Live Demo
+
+Add your deployed website link here after deployment.
+
+## 👨‍💻 Author
+
+**Ganesh Nakkina**
+
+GitHub: https://github.com/Ganesh074
+
+LinkedIn: Add your LinkedIn profile link here.
+
+## 📄 License
+
+This project is open source and available under the MIT License.
